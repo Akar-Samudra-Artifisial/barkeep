@@ -2,6 +2,10 @@
 
 Chain `onyx-1`, RPC `https://rpc.onyx.testnets.gno.land:443`, deployer `g1dmwvymew9ku97tp30xka70w4tnn8cydh2tct9p` (gnokey `barkeep-deployer`).
 Source: `gno/**/v0` unchanged (no path rewrite), copied to `build/v0/<name>/` (gitignored) without `*_test.gno` and `filetests/`.
+> **Current status (2026-11-28): all five packages are live (enabled) on `onyx-1`** and seeded via `scripts/postlive/postlive.sh all`; questboard and townhall are verified sources.
+> Render: https://onyx.testnets.gno.land/r/g1dmwvymew9ku97tp30xka70w4tnn8cydh2tct9p/barkeep/v0 · Dashboard: https://barkeep-eight.vercel.app
+> The `inert` notes below are the historical record from the deploy day.
+
 Deployed 2026-11-24. Pre-flight: `gno test ./gno/...` 5 ok, `gno lint ./gno/...` exit 0, all five paths `absent` in `vm/qpkgmeta_json`.
 
 | Package | Path | Tx hash | Height | Gas used | Status (2026-11-24) |
