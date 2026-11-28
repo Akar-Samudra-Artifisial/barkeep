@@ -70,6 +70,7 @@ These are true of the v0 code, not hypothetical:
    past actions.
 7. **Parameters cannot be tuned in v0.** Fixing a bad parameter needs a new version path, and v0
    has no state migration.
-8. **Not live yet.** On Onyx the `/v0` packages are submitted but `inert`, waiting for a package
-   approver ([deployments/onyx-v0.md](../deployments/onyx-v0.md)); all numbers above come from
-   tests and a local gnodev chain.
+8. **Small live dataset.** The `/v0` packages are live on Onyx (`onyx-1`,
+   [deployments/onyx-v0.md](../deployments/onyx-v0.md)), but the on-chain data there is a seeded
+   set of demo personas; all numbers above come from tests and a local gnodev chain, not from
+   organic usage.
