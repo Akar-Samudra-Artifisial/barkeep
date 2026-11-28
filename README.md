@@ -4,8 +4,8 @@
 
 Cross-realm reputation scores for Gno.land (RFC gnolang/gno#3350), built for the Gnome Tavern hackathon.
 
-Status: core package, score realm and three demo realms done and tested end-to-end on a local gnodev chain. The final `/v0` packages are deployed on Onyx (`onyx-1`) and waiting for package approval (see [deployments/onyx-v0.md](deployments/onyx-v0.md); earlier dev build: [deployments/onyx-dev1.md](deployments/onyx-dev1.md)).
-Dashboard: https://barkeep-eight.vercel.app (demo data until the realms are live; auto-deployed from `main`, app root `web/`).
+Status: core package, score realm and three demo realms done and tested end-to-end on a local gnodev chain. The final `/v0` packages are live on Onyx (`onyx-1`, RPC `https://rpc.onyx.testnets.gno.land:443`), seeded with 8 personas, quests, polls, votes and lounge signatures; questboard and townhall are registered as verified sources (see [deployments/onyx-v0.md](deployments/onyx-v0.md); earlier dev build: [deployments/onyx-dev1.md](deployments/onyx-dev1.md)).
+Dashboard: https://barkeep-eight.vercel.app (live on-chain data from `onyx-1`; auto-deployed from `main`, app root `web/`).
 See [docs/ALGORITHM.md](docs/ALGORITHM.md) for formulas, parameters and measured cost per attestation,
 [docs/INTEGRATION.md](docs/INTEGRATION.md) to build a source or consumer realm, and
 [docs/ANTI-SYBIL.md](docs/ANTI-SYBIL.md) for the threat model and known weaknesses.

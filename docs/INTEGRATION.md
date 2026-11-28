@@ -10,9 +10,10 @@ Formulas and parameters are in [ALGORITHM.md](ALGORITHM.md); the threat model is
 | `gno.land/r/<ns>/barkeep/v0` | `RegisterSource`, `Attest` (crossing) and all reads (non-crossing). |
 | `gno.land/p/<ns>/renown/v0` | Constants and pure math: categories, tier names and thresholds (`RegularMin`, `PatronMin`, `LegendMin`), `TierOf(score)`. |
 
-**Deployment status (2026-11-24):** all five `/v0` packages are submitted to Onyx (`onyx-1`) but are
-still `inert`, waiting for a package approver (GPAS). Until they are enabled, calls and queries on Onyx
-fail; use a local `gnodev` chain (see the README). Details: [deployments/onyx-v0.md](../deployments/onyx-v0.md).
+**Deployment status:** all five `/v0` packages are live on Onyx (`onyx-1`, RPC
+`https://rpc.onyx.testnets.gno.land:443`) and seeded with demo personas; questboard and townhall are
+registered as verified sources. A local `gnodev` chain (see the README) still works for development.
+Details: [deployments/onyx-v0.md](../deployments/onyx-v0.md).
 
 ## 1. Become a source
 
@@ -156,8 +157,8 @@ calls. All routes are `GET`:
 
 Responses are `{ ok: true, ... }` or `{ ok: false, kind, message }` with status 404
 (`not-deployed`), 502 (`parse`) or 503 (chain error). With `DATA_SOURCE=fixture` the app serves
-bundled demo data instead of the chain, which is what the public dashboard shows while the Onyx
-packages are inert.
+bundled demo data instead of the chain (offline development only); the public dashboard reads
+live data from Onyx.
 
 ## 4. Gas and limits
 
